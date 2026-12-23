@@ -1,25 +1,27 @@
-# FortyByte
-**Intelligence. Precision. Security.**
+![FortyByte — OSINT & Web Application Security. Investigate. Verify. Secure. Dark navy banner with a subtle radar illustration.](assets/fortybyte-banner.png)
 
-FortyByte is my independent cybersecurity learning portfolio. I'm studying open-source intelligence (OSINT), penetration testing and the defensive principles behind security assessments. I document methods, findings and limitations as I learn.
+I'm learning cybersecurity through practical experiments, Python development and independent study.
 
-## Current focus
+My current interests include open-source intelligence (OSINT), web application security, digital privacy and ethical penetration testing.
 
-- **OSINT:** source verification, image context, evidence quality and digital-footprint awareness.
-- **Security testing:** networking, Linux fundamentals, web application security and authorized practice labs.
-- **Documentation:** reproducible learning notes, checklists and clear security reports.
+I use this space to document what I learn, publish educational projects and share reproducible examples.
 
-## Educational resources
+## Featured projects
 
-- [Image Verification Handbook](https://github.com/fortybytesec/image-verification-handbook): a practical guide to reverse image search, source comparison and confidence assessments, including the NASA Blue Marble case study.
-- [EXIF Inspector](https://github.com/fortybytesec/exif-inspector): an offline Python utility for privacy-conscious EXIF metadata inspection, with synthetic examples and automated tests.
+| Project | Description |
+| --- | --- |
+| [EXIF Inspector](https://github.com/fortybytesec/exif-inspector) | A local Python utility for inspecting selected image metadata with privacy-conscious reporting. |
+| [Image Verification Handbook](https://github.com/fortybytesec/image-verification-handbook) | A practical guide to image verification, source evaluation and evidence documentation. |
 
-## Projects and methodology
+## Currently learning
 
-The handbook is my first documentation project. Future projects will be added only when they have useful, reviewed content.
+- Image verification and digital provenance
+- Authentication and authorization
+- Secure Python development
+- Web application security fundamentals
 
-I start with a clearly defined question, consult original sources, record what is observed, distinguish evidence from inference and document limitations. Corrections are recorded as meaningful changes. AI-assisted drafting is reviewed against cited sources and is not presented as independent hands-on testing.
+## Responsible research
 
-## Responsible security
+My projects use public information, synthetic data and authorised learning environments. Each project documents its purpose, limitations and verification methods.
 
-I work with public, non-sensitive examples, owned systems and explicitly authorized labs. I do not investigate private individuals, collect credentials, access systems without permission or publish confidential information. I value evidence and accuracy over contribution counts.
+AI-assisted drafting is reviewed against cited sources and is not presented as independent hands-on testing.
