@@ -12,6 +12,7 @@ FortyByte is my independent cybersecurity learning portfolio. I'm studying open-
 ## Educational resources
 
 - [Image Verification Handbook](https://github.com/fortybytesec/image-verification-handbook): a practical guide to reverse image search, source comparison and confidence assessments, including the NASA Blue Marble case study.
+- [EXIF Inspector](https://github.com/fortybytesec/exif-inspector): an offline Python utility for privacy-conscious EXIF metadata inspection, with synthetic examples and automated tests.
 
 ## Projects and methodology
 
